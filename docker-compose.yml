@@ -1,0 +1,8 @@
+name: inner-form
+
+services:
+  frontend:
+    build: ./frontend
+    ports:
+      - "127.0.0.1:8016:3000"
+    restart: unless-stopped
